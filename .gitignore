@@ -1,0 +1,33 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Trained model artifacts (regenerate with train.py)
+model/*.keras
+model/*.h5
+
+# Generated training graphs / reports (regenerate with train.py)
+screenshots/*.png
+screenshots/*.txt
+
+# Saved user drawings
+assets/drawing_*.png
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
